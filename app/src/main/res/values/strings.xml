@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Guddu AI</string>
+    <string name="notification_listener_label">Guddu AI Notification Reader</string>
+    <string name="reminder_channel_name">Guddu AI Reminders</string>
+    <string name="reminder_channel_description">Scheduled personal reminders and daily task alerts from Guddu AI</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="assistant_tagline">Your Multilingual Personal AI</string>
+    <string name="mic_permission_rationale">Guddu AI uses the microphone only when you tap the mic or enable foreground hands-free wake mode. Audio is never recorded in the background.</string>
+    <string name="notification_permission_rationale">Allow notifications so Guddu AI can alert you on time for your scheduled reminders.</string>
+</resources>

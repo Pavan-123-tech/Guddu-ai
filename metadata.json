@@ -1,0 +1,6 @@
+{
+  "name": "Guddu AI",
+  "description": "Futuristic multilingual Android AI voice assistant with Hindi and Indian language support, local conversation history, personal productivity, and smart Android actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
